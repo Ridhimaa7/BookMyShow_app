@@ -10,7 +10,7 @@ Object-oriented movie ticket booking system simulating core flows of BookMyShow:
 
 **Tech:** Python 3.10+, no external deps. In-memory storage for simplicity.
 
-## Run (VS Code friendly)
+## Run (VS Code)
 
 ```bash
 # 1) Create & activate venv
